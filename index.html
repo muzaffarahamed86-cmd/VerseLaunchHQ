@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VerseLaunch HQ - We build websites and apps for all sectors. Tech career coaching to land your first job.">
+    <meta name="robots" content="index, follow">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#6366f1">
+
+    <!-- Security Meta Tags -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <title>VerseLaunch HQ | Web & App Development | Tech Career Coaching</title>
+
+    <!-- Modern Font - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/editor.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">V</span>
+                <span>VerseLaunch</span>
+            </a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#services">Services</a>
+                <a href="#coaching">Coaching</a>
+                <a href="#curriculum">Curriculum</a>
+                <a href="#pricing">Pricing</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary">Get Started</a>
+                <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge animate-fade-in">
+                <span class="badge">Now Accepting Applications</span>
+            </div>
+
+            <h1 class="hero-title animate-fade-in-up">
+                Build Digital Products.<br>
+                <span class="gradient-text">Launch Your Tech Career.</span>
+            </h1>
+
+            <p class="hero-subtitle animate-fade-in-up delay-1">
+                We create stunning websites and apps for businesses across all industries.
+                Plus, expert coaching to help you land your first tech job.
+            </p>
+
+            <div class="hero-cta animate-fade-in-up delay-2">
+                <a href="#services" class="btn btn-primary btn-lg">
+                    Explore Services
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#coaching" class="btn btn-ghost btn-lg">
+                    Career Coaching
+                </a>
+            </div>
+
+            <!-- Stats -->
+            <div class="hero-stats animate-fade-in-up delay-3">
+                <div class="stat">
+                    <span class="stat-number">150+</span>
+                    <span class="stat-label">Projects Delivered</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">95%</span>
+                    <span class="stat-label">Client Satisfaction</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Careers Launched</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Background Elements -->
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+        </div>
+    </section>
+
+    <!-- Trusted By / Logos -->
+    <section class="logos-section">
+        <div class="container">
+            <p class="logos-label">Trusted by teams at</p>
+            <div class="logos-grid">
+                <div class="logo-item">Healthcare</div>
+                <div class="logo-item">Finance</div>
+                <div class="logo-item">E-commerce</div>
+                <div class="logo-item">Education</div>
+                <div class="logo-item">Startups</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">What We Do</span>
+                <h2 class="section-title">Build Anything Digital</h2>
+                <p class="section-subtitle">
+                    From landing pages to complex enterprise applications,
+                    we bring your digital vision to life.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/>
+                            <path d="M8 21h8M12 17v4"/>
+                        </svg>
+                    </div>
+                    <h3>Website Development</h3>
+                    <p>Modern, responsive websites that look stunning on every device. Built for speed and conversion.</p>
+                    <ul class="service-list">
+                        <li>Corporate & Business Sites</li>
+                        <li>E-commerce Platforms</li>
+                        <li>Landing Pages</li>
+                        <li>Portfolio Sites</li>
+                    </ul>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="5" y="2" width="14" height="20" rx="2"/>
+                            <path d="M12 18h.01"/>
+                        </svg>
+                    </div>
+                    <h3>Mobile Apps</h3>
+                    <p>Native and cross-platform mobile applications that users love to use every day.</p>
+                    <ul class="service-list">
+                        <li>iOS Development</li>
+                        <li>Android Development</li>
+                        <li>React Native / Flutter</li>
+                        <li>App Store Optimization</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>
+                        </svg>
+                    </div>
+                    <h3>Web Applications</h3>
+                    <p>Powerful SaaS platforms and custom web apps built to scale with your business.</p>
+                    <ul class="service-list">
+                        <li>SaaS Platforms</li>
+                        <li>Dashboards & Analytics</li>
+                        <li>API Development</li>
+                        <li>Cloud Solutions</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Enterprise Solutions</h3>
+                    <p>Scalable systems for large organizations with complex requirements and integrations.</p>
+                    <ul class="service-list">
+                        <li>CRM & ERP Systems</li>
+                        <li>Workflow Automation</li>
+                        <li>System Integration</li>
+                        <li>Security & Compliance</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coaching Section -->
+    <section class="section section-dark" id="coaching">
+        <div class="container">
+            <div class="coaching-layout">
+                <div class="coaching-content">
+                    <span class="section-badge badge-light">Career Coaching</span>
+                    <h2 class="section-title text-white">Land Your First Tech Job</h2>
+                    <p class="section-subtitle text-light">
+                        An 8-week cohort-based program designed to take you from
+                        uncertainty to a signed offer. Built by engineers who've
+                        been on both sides of the hiring table.
+                    </p>
+
+                    <div class="coaching-features">
+                        <div class="coaching-feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                    <path d="M22 4L12 14.01l-3-3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Live Coaching Calls</h4>
+                                <p>Weekly sessions with real-time feedback</p>
+                            </div>
+                        </div>
+                        <div class="coaching-feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                    <path d="M22 4L12 14.01l-3-3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Mock Interviews</h4>
+                                <p>Practice with experienced engineers</p>
+                            </div>
+                        </div>
+                        <div class="coaching-feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                    <path d="M22 4L12 14.01l-3-3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Resume Reviews</h4>
+                                <p>ATS-optimized resumes that convert</p>
+                            </div>
+                        </div>
+                        <div class="coaching-feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                    <path d="M22 4L12 14.01l-3-3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Community Access</h4>
+                                <p>Network with 500+ alumni</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#pricing" class="btn btn-white btn-lg">
+                        View Programs
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <div class="coaching-stats">
+                    <div class="stat-card">
+                        <span class="stat-card-number">8</span>
+                        <span class="stat-card-label">Week Program</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-card-number">95%</span>
+                        <span class="stat-card-label">Success Rate</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-card-number">1:1</span>
+                        <span class="stat-card-label">Mentorship</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-card-number">500+</span>
+                        <span class="stat-card-label">Alumni Network</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Section -->
+    <section class="section" id="curriculum">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">The Journey</span>
+                <h2 class="section-title">8-Week Curriculum</h2>
+                <p class="section-subtitle">
+                    A structured path from preparation to your first offer,
+                    with live coaching at every step.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span>1</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-week">Week 1</span>
+                        <h3>Career Clarity & Positioning</h3>
+                        <p>Define your target role, understand the market, build your narrative.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span>2</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-week">Week 2</span>
+                        <h3>Resume & LinkedIn Optimization</h3>
+                        <p>ATS-optimized resume, LinkedIn strategy, GitHub profile setup.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span>3-4</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-week">Weeks 3-4</span>
+                        <h3>Technical Interview Prep</h3>
+                        <p>DSA patterns, problem-solving framework, live mock coding sessions.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span>5</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-week">Week 5</span>
+                        <h3>System Design Basics</h3>
+                        <p>Core concepts, common systems, communicating trade-offs.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span>6</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-week">Week 6</span>
+                        <h3>Behavioral Interviews</h3>
+                        <p>STAR method, story bank creation, mock behavioral rounds.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span>7</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-week">Week 7</span>
+                        <h3>Job Search & Networking</h3>
+                        <p>Pipeline building, cold outreach, referral strategies.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span>8</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-week">Week 8</span>
+                        <h3>Offer & Negotiation</h3>
+                        <p>Evaluating offers, negotiation tactics, closing strong.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-bonus">
+                    <div class="timeline-marker">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-week">Bonus</span>
+                        <h3>First 90 Days Success</h3>
+                        <p>Onboarding strategies, building credibility, career trajectory planning.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section-gray" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Investment</span>
+                <h2 class="section-title">Choose Your Path</h2>
+                <p class="section-subtitle">
+                    Flexible options designed to match your learning style and career goals.
+                </p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Self-Paced</h3>
+                        <p class="price-desc">Learn at your own speed</p>
+                        <div class="price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">297</span>
+                        </div>
+                    </div>
+                    <ul class="price-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            All 8 course modules (video)
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            Resume template library
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            Discord community access
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            Email support
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-full">Get Started</a>
+                </div>
+
+                <div class="price-card price-card-featured">
+                    <div class="price-badge">Most Popular</div>
+                    <div class="price-header">
+                        <h3>Cohort Program</h3>
+                        <p class="price-desc">Live coaching included</p>
+                        <div class="price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">797</span>
+                        </div>
+                    </div>
+                    <ul class="price-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            Everything in Self-Paced
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            Weekly live group calls
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            1 resume review session
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            1 mock interview session
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            Accountability partner
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-full">Join Next Cohort</a>
+                </div>
+
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>VIP Coaching</h3>
+                        <p class="price-desc">Full 1-on-1 support</p>
+                        <div class="price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">1,997</span>
+                        </div>
+                    </div>
+                    <ul class="price-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            Everything in Cohort
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            4 private 1-on-1 sessions
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            Unlimited async Q&A
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            Offer negotiation support
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                            30-day post-offer check-in
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-full">Apply Now</a>
+                </div>
+            </div>
+
+            <!-- Guarantee -->
+            <div class="guarantee">
+                <div class="guarantee-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <div class="guarantee-content">
+                    <h4>14-Day Money-Back Guarantee</h4>
+                    <p>Not satisfied? Get a full refund within 14 days, no questions asked.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <span class="section-badge">Let's Talk</span>
+                    <h2 class="section-title">Start Your Journey</h2>
+                    <p class="section-subtitle">
+                        Whether you need a website, an app, or career guidance,
+                        we're here to help you succeed.
+                    </p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <path d="M22 6l-10 7L2 6"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">hello@verselaunchhq.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Remote-First Company</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="interest">I'm Interested In</label>
+                        <select id="interest" name="interest" required>
+                            <option value="">Select an option</option>
+                            <option value="website">Website Development</option>
+                            <option value="app">Mobile App Development</option>
+                            <option value="webapp">Web Application</option>
+                            <option value="coaching-self">Career Coaching - Self-Paced</option>
+                            <option value="coaching-cohort">Career Coaching - Cohort</option>
+                            <option value="coaching-vip">Career Coaching - VIP</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about your project or goals..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full btn-lg">
+                        Send Message
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">V</span>
+                        <span>VerseLaunch</span>
+                    </a>
+                    <p>Building digital products and launching tech careers since 2024.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                        <a href="#" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Web Development</a></li>
+                            <li><a href="#services">Mobile Apps</a></li>
+                            <li><a href="#services">Web Applications</a></li>
+                            <li><a href="#services">Enterprise</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Coaching</h4>
+                        <ul>
+                            <li><a href="#curriculum">Curriculum</a></li>
+                            <li><a href="#pricing">Pricing</a></li>
+                            <li><a href="#contact">Apply Now</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                            <li><a href="terms.html">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 VerseLaunch HQ. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/editor.js"></script>
+</body>
+</html>
