@@ -189,8 +189,8 @@
     // Intersection Observer for scroll animations
     if ('IntersectionObserver' in window) {
         const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
+            threshold: 0.05,
+            rootMargin: '0px 0px 0px 0px'
         };
 
         const observer = new IntersectionObserver((entries) => {
@@ -202,7 +202,7 @@
             });
         }, observerOptions);
 
-        // Add animation class
+        // Add animation class with fallback visibility
         const style = document.createElement('style');
         style.textContent = `
             .animate-on-scroll {
@@ -214,15 +214,32 @@
                 opacity: 1;
                 transform: translateY(0);
             }
+            /* Fallback: show elements after 2s if animation doesn't trigger */
+            @media (prefers-reduced-motion: reduce) {
+                .animate-on-scroll {
+                    opacity: 1;
+                    transform: none;
+                }
+            }
         `;
         document.head.appendChild(style);
 
-        // Observe elements
-        document.querySelectorAll('.service-card, .timeline-item, .price-card, .stat-card').forEach((el, i) => {
-            el.classList.add('animate-on-scroll');
-            el.style.transitionDelay = `${i * 0.1}s`;
-            observer.observe(el);
+        // Observe elements with staggered delay (reset per section)
+        const sections = ['.service-card', '.timeline-item', '.price-card', '.stat-card'];
+        sections.forEach(selector => {
+            document.querySelectorAll(selector).forEach((el, i) => {
+                el.classList.add('animate-on-scroll');
+                el.style.transitionDelay = `${i * 0.08}s`;
+                observer.observe(el);
+            });
         });
+
+        // Fallback: make visible after 3 seconds if not already
+        setTimeout(() => {
+            document.querySelectorAll('.animate-on-scroll:not(.animate-visible)').forEach(el => {
+                el.classList.add('animate-visible');
+            });
+        }, 3000);
     }
 
     // Prevent form resubmission
